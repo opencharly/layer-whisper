@@ -44,8 +44,7 @@ and prints `--model` in its usage, and that `ffmpeg` is on PATH for decoding.
 - `charly.yml` — the `whisper:` candy entity (the `require:` list, the `check:`
   assertions) and the embedded `whisper-skill:` skill entity.
 - `pixi.toml` / `pixi.lock` — the pixi environment that installs `openai-whisper`.
-- `CHANGELOG/` — per-CalVer release history.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
