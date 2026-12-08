@@ -50,9 +50,10 @@ whisper:
             # at the image user's ~/.cache/whisper. Pin it so a bound deployment uses the
             # bound model cache instead of downloading into /root.
             HOME: "/home/user"
-        volume:
-            - name: whisper-models
-              path: "~/.cache/whisper"
+        mount:
+            whisper-models:
+                path: "~/.cache/whisper"
+                lease: exclusive
         service:
             - name: whisper-asr
               exec: "%(ENV_HOME)s/.local/bin/whisper-asr-start"
